@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بطاقة اليوم - سمنة اليمن</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Raleway:wght@400;500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Lora', serif;
+            background-color: #faf8f3;
+            color: #3e2723;
+            line-height: 1.6;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: #2d5016;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 1.25rem;
+            margin-top: 2rem;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-family: 'Raleway', sans-serif;
+            font-size: 1.125rem;
+            font-weight: 500;
+            color: #8b6f47;
+        }
+        
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: white;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        header .container {
+            max-width: 56rem;
+            margin: 0 auto;
+            padding: 1.5rem 1rem;
+            text-align: center;
+        }
+        
+        main {
+            max-width: 56rem;
+            margin: 0 auto;
+            padding: 3rem 1rem;
+        }
+        
+        .hero-section {
+            margin-bottom: 3rem;
+        }
+        
+        .hero-section img {
+            width: 100%;
+            height: auto;
+            border-radius: 0.5rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .card {
+            background: white;
+            border: 2px solid #d4cfc5;
+            border-radius: 0.5rem;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .card-header {
+            display: flex;
+            gap: 1rem;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+        
+        .card-icon {
+            width: 2rem;
+            height: 2rem;
+            color: #2d5016;
+            flex-shrink: 0;
+            margin-top: 0.25rem;
+        }
+        
+        .card-content {
+            flex: 1;
+        }
+        
+        .card-content p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+        
+        .card-content strong {
+            color: #2d5016;
+        }
+        
+        .card-image {
+            margin-top: 1.5rem;
+            border-radius: 0.5rem;
+            overflow: hidden;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 16rem;
+            object-fit: cover;
+        }
+        
+        .list-item {
+            display: flex;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+        }
+        
+        .list-bullet {
+            color: #2d5016;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        
+        .list-text {
+            flex: 1;
+        }
+        
+        .form-group {
+            margin-bottom: 1rem;
+        }
+        
+        .form-group label {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: #3e2723;
+            margin-bottom: 0.5rem;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 0.5rem 1rem;
+            border: 1px solid #d4cfc5;
+            border-radius: 0.5rem;
+            font-family: 'Lora', serif;
+            transition: all 0.2s ease;
+        }
+        
+        .form-group input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #2d5016;
+            border-color: #2d5016;
+        }
+        
+        button {
+            width: 100%;
+            background-color: #2d5016;
+            color: #f5f3f0;
+            font-weight: 600;
+            padding: 0.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: 'Lora', serif;
+        }
+        
+        button:hover {
+            opacity: 0.9;
+        }
+        
+        footer {
+            background-color: #2d5016;
+            color: #f5f3f0;
+            margin-top: 4rem;
+            padding: 2rem;
+            text-align: center;
+        }
+        
+        footer p {
+            font-size: 0.875rem;
+        }
+        
+        footer .copyright {
+            margin-bottom: 0.5rem;
+        }
+        
+        footer .description {
+            opacity: 0.75;
+            font-size: 0.75rem;
+        }
+        
+        @media (max-width: 640px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.5rem;
+            }
+            
+            .card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>بطاقة اليوم</h1>
+            <p class="subtitle">طائر سمنة اليمن</p>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="https://private-us-east-1.manuscdn.com/sessionFile/n5Xn79Qu2Zer6PCKPecjg1/sandbox/RUydPSoqIIvflnT6xfnlcI-img-1_1770069664000_na1fn_eWVtZW5fdGhydXNoX2hlcm8.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjVYbjc5UXUyWmVyNlBDS1BlY2pnMS9zYW5kYm94L1JVeWRQU29xSUl2ZmxuVDZ4Zm5sY0ktaW1nLTFfMTc3MDA2OTY2NDAwMF9uYTFmbl9lV1Z0Wlc1ZmRHaHlkWE5vWDJobGNtOC5wbmc~eC1vc3MtcHJvY2Vzcz1pbWFnZS9yZXNpemUsd18xOTIwLGhfMTkyMC9mb3JtYXQsd2VicC9xdWFsaXR5LHFfODAiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=dmP7zF~glMPSqUo9JvwbQLpAVigTJrTgnXp0hhXFA4SjoECB68tC7evvEwxeodHosOVsXvyzFK2ZOSauRIhZ80tS0O5N38SzrWjySV7Gqo5KL0uL8i~~N6wzwi6Rrzyk5WOJmE6Y0ZXphrac3GuQldmq4fEuZYtb-SS7TCbfjIZTVwPutBH-BUV-BV5wXYx0Iyg6D~LuRc~jaoDO5rdnuBbxThm5ZkFt8zP8JicVpOwF5VT8P3GuavpqqEPAgDcdgb9cTyVjc1LojemDL5QQsieb3TonOzauyjEKnZ6Y5iNU2orCyVS-RoGU25vOqe0baJEbjYXFipZ3k0jYklE-mg__" alt="سمنة اليمن">
+        </section>
+
+        <!-- Introduction Card -->
+        <div class="card">
+            <div class="card-header">
+                <span class="card-icon">🌿</span>
+                <div class="card-content">
+                    <h2>التعريف</h2>
+                </div>
+            </div>
+            <div class="card-content">
+                <p><strong>الاسم العربي:</strong> سمنة اليمن</p>
+                <p><strong>الاسم العلمي:</strong> Turdus menachensis</p>
+                <p><strong>الاسم الإنجليزي:</strong> Yemen Thrush</p>
+                <p>طائر متوسط الحجم من فصيلة السمنة، يتميز بلونه البني الزيتوني وريشه الناعم. يتمتع بمنقار أصفر برتقالي ممتلئ، وله تخطيط أسود على الزور وتنقيط داكن في الصدر. يعتبر طائراً خجولاً يميل للتخفي بين أوراق الأشجار الكثيفة.</p>
+            </div>
+        </div>
+
+        <!-- Habitat Card -->
+        <div class="card">
+            <div class="card-header">
+                <span class="card-icon">⛰️</span>
+                <div class="card-content">
+                    <h2>الموطن</h2>
+                </div>
+            </div>
+            <div class="card-content">
+                <p>يتواجد طائر سمنة اليمن في المرتفعات الجبلية بشمال اليمن وجنوب غرب المملكة العربية السعودية، خاصة في جبال السروات. يعيش على ارتفاعات تزيد عن 2100 متر في غابات العرعر الكثيفة والوديان ذات الشجيرات الكثيفة.</p>
+                <div class="card-image">
+                    <img src="https://private-us-east-1.manuscdn.com/sessionFile/n5Xn79Qu2Zer6PCKPecjg1/sandbox/RUydPSoqIIvflnT6xfnlcI-img-2_1770069664000_na1fn_eWVtZW5fdGhydXNoX2hhYml0YXQ.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjVYbjc5UXUyWmVyNlBDS1BlY2pnMS9zYW5kYm94L1JVeWRQU29xSUl2ZmxuVDZ4Zm5sY0ktaW1nLTJfMTc3MDA2OTY2NDAwMF9uYTFmbl9lV1Z0Wlc1ZmRHaHlkWE5vWDJoaFltbDBZWFEucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=EKlZvX14hTcMvh3ocSywAoB8rh0QQmAZHK-MCplIyzlt4RQPiS0MqBfXmpm7hi~XarZpEiz0ZWSB4G8EMbeK2nivLUR2L8Xdh2tdkVgv987zqs3Dqkvt8ISfz43Sjkl0JXC274HlLYIHsDmGl34CKetMtXbmXYlCp8QDtYJ0rYpkVKfcwEbLdZ0FluY1uFZTd3bJ8rDax32U2kSxYaomKMqpd6t3aNXeBajvkMZmJs3CSH8WdOgSA~51S1gF0sCAFFtmrvdBVs3cRPHHe6c~Vii~8cZWrqa5x9t6g3ih7fBDZkU465HVWqktOtn6kFM-YxGpaIfN46-Vyv2pX4I35w__" alt="موطن سمنة اليمن">
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Protect Card -->
+        <div class="card">
+            <div class="card-header">
+                <span class="card-icon">❤️</span>
+                <div class="card-content">
+                    <h2>لماذا نحميه؟</h2>
+                </div>
+            </div>
+            <div class="card-content">
+                <h3>الندرة والتوطن:</h3>
+                <p>يعتبر نوعاً متوطناً في منطقة جغرافية محدودة جداً، حيث يوجد فقط في شبه الجزيرة العربية. هذا يجعله عرضة للانقراض إذا تدهورت بيئته الطبيعية.</p>
+                
+                <h3>حالة الحماية:</h3>
+                <p>مصنف كنوع "قريب من الخطر" (Near Threatened) بسبب فقدان الموائل الطبيعية والاحتطاب الجائر لغابات العرعر.</p>
+                
+                <h3>الأهمية البيئية:</h3>
+                <p>يلعب دوراً مهماً في التوازن البيئي من خلال تغذيته على اللافقاريات والحشرات، وتوزيع بذور الفاكهة التي يتناولها عبر الغابات الجبلية.</p>
+                
+                <div class="card-image">
+                    <img src="https://private-us-east-1.manuscdn.com/sessionFile/n5Xn79Qu2Zer6PCKPecjg1/sandbox/RUydPSoqIIvflnT6xfnlcI-img-3_1770069665000_na1fn_eWVtZW5fdGhydXNoX2Nsb3NldXA.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvbjVYbjc5UXUyWmVyNlBDS1BlY2pnMS9zYW5kYm94L1JVeWRQU29xSUl2ZmxuVDZ4Zm5sY0ktaW1nLTNfMTc3MDA2OTY2NTAwMF9uYTFmbl9lV1Z0Wlc1ZmRHaHlkWE5vWDJOc2IzTmxkWEEucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=pXnFwo3vIWfjtgoPCDfiG2CX1QH9-X769zYT~aTlmep5-VhIrwIOmRCZTOkoQt3S5u71tqHX80KCyUcwlbHftqkfn0TpTTnyCG1dZSNs8rDZjvulEVrbMYVh6b0WUtDB-iZp23o5inj6vsU3PXxIkanrLDGbO512cjylEVr1qnocqcHWtZ8B5de-8NbjYHT3eRBgHLhuSD~4U2PyDeCOLC0BcTcj2ThBoKACpVe2tcxL3WfslNLEefm3ImvcA-YdCuz6eknOcWNJN0wL7UonGsjo~I1wtDFlimPYts4VtzHnqfTrDhToY51FQALT-P-w8Lh-oV-zJt~WQyFVf2Kx8A__" alt="صورة قريبة لسمنة اليمن">
+                </div>
+            </div>
+        </div>
+
+        <!-- How to Help Card -->
+        <div class="card">
+            <div class="card-header">
+                <span class="card-icon">🤝</span>
+                <div class="card-content">
+                    <h2>كيف نساعده؟</h2>
+                </div>
+            </div>
+            <div class="card-content">
+                <div class="list-item">
+                    <span class="list-bullet">•</span>
+                    <span class="list-text"><strong>حماية الغابات:</strong> دعم جهود حماية غابات العرعر والمناطق الجبلية من الاحتطاب الجائر والتطور العمراني.</span>
+                </div>
+                <div class="list-item">
+                    <span class="list-bullet">•</span>
+                    <span class="list-text"><strong>التوعية المدرسية:</strong> نشر الوعي بأهمية الطيور المتوطنة والحفاظ على بيئتها الطبيعية بين الطلاب والمجتمع.</span>
+                </div>
+                <div class="list-item">
+                    <span class="list-bullet">•</span>
+                    <span class="list-text"><strong>توفير المياه:</strong> وضع أوعية ماء نظيفة في المناطق الجبلية خلال فترات الجفاف لمساعدة الطيور على البقاء.</span>
+                </div>
+                <div class="list-item">
+                    <span class="list-bullet">•</span>
+                    <span class="list-text"><strong>دعم الأبحاث:</strong> المساهمة في الدراسات العلمية لفهم احتياجات الطائر وتحسين استراتيجيات حمايته.</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Student Form Card -->
+        <div class="card">
+            <h2>اسمك وشعبتك</h2>
+            <form>
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" placeholder="أدخل اسمك الكامل" required>
+                </div>
+                <div class="form-group">
+                    <label for="class">الشعبة</label>
+                    <input type="text" id="class" placeholder="أدخل شعبتك (مثال: أ1، ب2)" required>
+                </div>
+                <button type="submit">إرسال</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p class="copyright">© 2026 بطاقة اليوم - سمنة اليمن | جميع الحقوق محفوظة</p>
+        <p class="description">معلومات تعليمية عن الطيور المتوطنة في شبه الجزيرة العربية</p>
+    </footer>
+</body>
+</html>
